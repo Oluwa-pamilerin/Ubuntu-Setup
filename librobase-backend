@@ -1,0 +1,9 @@
+docker run -d --restart unless-stopped -p 8880:8880 ghcr.io/remsky/kokoro-fastapi-cpu:latest
+
+
+
+
+sudo docker run -d \
+  --name redis-server \
+  -p 6379:6379 \
+  redis:latest
